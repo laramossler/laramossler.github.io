@@ -1,0 +1,26 @@
+# Everyone is welcome: search engines, AI answer engines (fetching pages to answer someone's question)
+# and AI training crawlers. To keep answers but opt out of training, change the four training
+# crawlers below (GPTBot, Google-Extended, Applebot-Extended, CCBot) to Disallow: /
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://laramossler.com/sitemap.xml

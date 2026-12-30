@@ -1,0 +1,315 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Dispatches, letters by Lara Mossler",
+ "home_page_url": "https://laramossler.com/",
+ "feed_url": "https://laramossler.com/letters.json",
+ "description": "A letter every Wednesday: one subject, one photograph, a gift in the P.S. Subscribe at https://signalandnoise1.beehiiv.com/subscribe",
+ "authors": [
+  {
+   "name": "Lara Mossler",
+   "url": "https://laramossler.com/"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-49-december-23-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-49-december-23-2026",
+   "title": "Dispatches No. 49",
+   "date_published": "2026-12-23T17:33:34+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-48-december-16-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-48-december-16-2026",
+   "title": "Dispatches No. 48",
+   "date_published": "2026-12-17T04:17:07+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-47-december-9-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-47-december-9-2026",
+   "title": "Dispatches No. 47",
+   "date_published": "2026-12-10T00:48:19+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-46-december-2-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-46-december-2-2026",
+   "title": "Dispatches No. 46",
+   "date_published": "2026-12-02T17:04:52+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-44-november-18-2026-0ca8",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-44-november-18-2026-0ca8",
+   "title": "Dispatches No. 45",
+   "date_published": "2026-11-26T01:16:17+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-44-november-18-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-44-november-18-2026",
+   "title": "Dispatches No. 44",
+   "date_published": "2026-11-19T03:39:06+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-43-november-11-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-43-november-11-2026",
+   "title": "Dispatches No. 43",
+   "date_published": "2026-11-12T00:31:47+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-42-november-4-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-42-november-4-2026",
+   "title": "Dispatches No. 42",
+   "date_published": "2026-11-04T19:39:02+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-41-october-28-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-41-october-28-2026",
+   "title": "Dispatches No. 41",
+   "date_published": "2026-10-28T20:48:43+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-40-october-21-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-40-october-21-2026",
+   "title": "Dispatches No. 40",
+   "date_published": "2026-10-21T19:28:36+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-38-october-14-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-38-october-14-2026",
+   "title": "Dispatches No. 39",
+   "date_published": "2026-10-14T21:55:32+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-38-october-7-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-38-october-7-2026",
+   "title": "Dispatches No. 38",
+   "date_published": "2026-10-07T15:34:17+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-37-september-30-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-37-september-30-2026",
+   "title": "Dispatches No. 37",
+   "date_published": "2026-09-30T23:36:59+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-36-september-23-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-36-september-23-2026",
+   "title": "Dispatches No. 36",
+   "date_published": "2026-09-23T23:11:12+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-35-september-9-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-35-september-9-2026",
+   "title": "Dispatches No. 35",
+   "date_published": "2026-09-09T23:22:21+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-34-september-2-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-34-september-2-2026",
+   "title": "Dispatches No. 34",
+   "date_published": "2026-09-02T15:47:41+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-33-august-26-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-33-august-26-2026",
+   "title": "Dispatches No. 33",
+   "date_published": "2026-08-26T23:28:05+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-32-august-19-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-32-august-19-2026",
+   "title": "Dispatches No. 32",
+   "date_published": "2026-08-19T23:00:31+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-31-august-12-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-31-august-12-2026",
+   "title": "Dispatches No. 31",
+   "date_published": "2026-08-13T04:21:02+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-30-august-5-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-30-august-5-2026",
+   "title": "Dispatches No. 30",
+   "date_published": "2026-08-05T21:57:38+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-29-july-29-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-29-july-29-2026",
+   "title": "Dispatches No. 29",
+   "date_published": "2026-07-29T19:05:41+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-22-july-15-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-22-july-15-2026",
+   "title": "Dispatches No. 28",
+   "date_published": "2026-07-22T16:39:19+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-27-july-15-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-27-july-15-2026",
+   "title": "Dispatches No. 27",
+   "date_published": "2026-07-15T21:30:03+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-26-july-8-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-26-july-8-2026",
+   "title": "Dispatches No. 26",
+   "date_published": "2026-07-08T21:16:34+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-25-july-1-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-25-july-1-2026",
+   "title": "Dispatches No. 25",
+   "date_published": "2026-07-01T16:11:57+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-24-june-24-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-24-june-24-2026",
+   "title": "Dispatches No. 24",
+   "date_published": "2026-06-24T19:16:51+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-23-june-17-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-23-june-17-2026",
+   "title": "Dispatches No. 23",
+   "date_published": "2026-06-17T22:02:16+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-22-june-10-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-22-june-10-2026",
+   "title": "Dispatches No. 22",
+   "date_published": "2026-06-10T21:56:09+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-21-june-3-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-21-june-3-2026",
+   "title": "Dispatches No. 21",
+   "date_published": "2026-06-03T17:10:00+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-20-may-27-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-20-may-27-2026",
+   "title": "Dispatches No. 20",
+   "date_published": "2026-05-27T22:36:48+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-19-may-20-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-19-may-20-2026",
+   "title": "Dispatches No. 19",
+   "date_published": "2026-05-20T18:14:13+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-18-may-13-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-18-may-13-2026",
+   "title": "Dispatches No. 18",
+   "date_published": "2026-05-13T17:49:35+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-17-may-6-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-17-may-6-2026",
+   "title": "Dispatches No. 17",
+   "date_published": "2026-05-06T18:11:00+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-16-april-29-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-16-april-29-2026",
+   "title": "Dispatches No. 16",
+   "date_published": "2026-04-29T20:08:48+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-15-april-22-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-15-april-22-2026",
+   "title": "Dispatches No. 15",
+   "date_published": "2026-04-22T19:40:58+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-14-april-15-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-14-april-15-2026",
+   "title": "Dispatches No. 14",
+   "date_published": "2026-04-15T18:11:00+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-13-april-8-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-13-april-8-2026",
+   "title": "Dispatches No. 13",
+   "date_published": "2026-04-08T17:49:30+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-13-april-1-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-13-april-1-2026",
+   "title": "Dispatches No. 13",
+   "date_published": "2026-04-01T19:22:00+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-12-march-25-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-12-march-25-2026",
+   "title": "Dispatches No. 12",
+   "date_published": "2026-03-25T23:38:02+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-11-march-18-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-11-march-18-2026",
+   "title": "Dispatches No. 11",
+   "date_published": "2026-03-18T20:04:03+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-10-march-11-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-10-march-11-2026",
+   "title": "Dispatches No. 10",
+   "date_published": "2026-03-11T18:35:32+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-9-march-4-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-9-march-4-2026",
+   "title": "Dispatches No. 9",
+   "date_published": "2026-03-04T17:01:40+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-8-february-25-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-8-february-25-2026",
+   "title": "Dispatches No. 8",
+   "date_published": "2026-02-25T20:00:57+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-7-february-18-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-7-february-18-2026",
+   "title": "Dispatches No. 7",
+   "date_published": "2026-02-18T18:55:35+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-6-february-11-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-6-february-11-2026",
+   "title": "Dispatches No. 6",
+   "date_published": "2026-02-11T19:22:38+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-5-february-4-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-5-february-4-2026",
+   "title": "Dispatches No. 5",
+   "date_published": "2026-02-04T21:00:00+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-4-january-28th",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-4-january-28th",
+   "title": "Dispatches No. 4",
+   "date_published": "2026-01-29T01:51:22+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-3-january-21-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-3-january-21-2026",
+   "title": "Dispatches No. 3",
+   "date_published": "2026-01-21T20:03:37+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-2-january-14-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-2-january-14-2026",
+   "title": "Dispatches No. 2",
+   "date_published": "2026-01-14T18:01:24+00:00"
+  },
+  {
+   "id": "https://signalandnoise1.beehiiv.com/p/dispatch-1-january-8-2026",
+   "url": "https://signalandnoise1.beehiiv.com/p/dispatch-1-january-8-2026",
+   "title": "Dispatches No. 1",
+   "date_published": "2026-01-08T17:09:40+00:00"
+  }
+ ]
+}
