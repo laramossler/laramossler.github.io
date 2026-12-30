@@ -100,6 +100,15 @@ footer{border-top:1px solid var(--silver);padding:26px 0 34px;display:flex;justi
 details{border-bottom:1px solid var(--silver);padding:16px 0} summary{cursor:pointer;font-size:23px} details p{margin-top:10px;color:var(--ink);max-width:62ch}
 .phases{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:10px} .phases div{border-top:1px solid var(--ink);padding-top:12px} .phases b{font-weight:400;font-size:28px;display:block}
 @media (max-width:900px){.phases{grid-template-columns:1fr 1fr}}
+
+/* mobile nav: logo on its own row, links on a second row so nothing runs off screen */
+nav{gap:24px}
+@media (max-width:640px){
+ nav{flex-wrap:wrap;row-gap:14px;padding:20px 0 16px}
+ nav .mono{flex-basis:100%;line-height:1}
+ nav ul{width:100%;flex-wrap:wrap;justify-content:space-between;gap:8px 6px;font-size:10.5px;letter-spacing:.1em}
+ nav ul a{display:inline-block;padding:6px 0 4px}
+}
 </style></head>
 <body><div class="wrap">
 <nav><a class="mono" href="/">LM</a><ul class="cap"><li><a href="/">Home</a></li><li><a href="#reading">Reading</a></li><li><a href="#faq">Questions</a></li><li><a href="#join">Join</a></li></ul></nav>

@@ -111,6 +111,15 @@ footer{border-top:1px solid var(--silver);padding:26px 0 34px;display:flex;justi
 .plist a{padding:22px 28px;margin:0 -28px;border-radius:2px}
 .plist .go{padding-left:12px}
 @media (max-width:760px){.plist a{padding:18px 16px;margin:0 -16px}}
+
+/* mobile nav: logo on its own row, links on a second row so nothing runs off screen */
+nav{gap:24px}
+@media (max-width:640px){
+ nav{flex-wrap:wrap;row-gap:14px;padding:20px 0 16px}
+ nav .mono{flex-basis:100%;line-height:1}
+ nav ul{width:100%;flex-wrap:wrap;justify-content:space-between;gap:8px 6px;font-size:10.5px;letter-spacing:.1em}
+ nav ul a{display:inline-block;padding:6px 0 4px}
+}
 </style></head>
 <body>
 <div class="wrap">
