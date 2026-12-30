@@ -1,2 +1,2 @@
-# -laramossler.github.io
+# laramossler.github.io
 public-facing site
